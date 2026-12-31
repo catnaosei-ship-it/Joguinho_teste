@@ -77,3 +77,9 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
  .agent-photo { width:68px; height:68px; }
 }
 .rolltotal.natural-20 { color:#9fe0ad; text-shadow:0 0 16px #75c68b44; }
+
+/* Etapa 1.2 — ajustes de interação e leitura em telas pequenas */
+.skillidentity{display:flex;align-items:center;gap:10px;min-width:0}.skillidentity>div{min-width:0}.skill-roll-inline{flex:0 0 auto;min-width:58px}.skillactions{justify-content:flex-end}.roll-panel.is-closed{display:none!important}.combat-mode{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}.combat-mode .hint{margin-top:3px}.ritual-element{font-weight:700}.resource[data-tone="full"]{background:#203b2b}.resource[data-tone="mid"]{background:#293b30}.resource[data-tone="low"]{background:#37352d}.resource[data-tone="critical"]{background:#482b2d}.resource[data-tone="empty"]{background:#551f26}
+@media(max-width:760px){.skillrow{grid-template-columns:minmax(0,1fr) auto;gap:6px}.skillidentity{gap:7px}.skill-roll-inline{min-width:54px;padding:6px 7px}.skillactions .btn{min-height:36px;padding:6px 8px}.combat-mode{align-items:flex-start;flex-direction:column}.combat-mode button{width:100%}}
+
+.combat-pips{display:inline-flex;gap:6px;vertical-align:middle;margin-right:8px}.combat-pips i{display:block;width:12px;height:12px;border-radius:50%;border:1px solid #8ca494;background:#8ca494}.combat-pips i.spent{background:#a34c4c;border-color:#d16a70}.page.permadead .panel,.page.permadead .resource,.page.permadead .itemcard,.page.permadead .roll-panel{background:#481d23!important;border-color:#b94a50!important}.page.permadead .agentname,.page.permadead .resource b,.page.permadead h2,.page.permadead h3{color:#ffb5b8!important}
