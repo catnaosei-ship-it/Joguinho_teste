@@ -39,3 +39,11 @@ Não coloque chaves secretas do backend neste repositório. Apenas uma chave pub
 - A lista de NEX mostra apenas marcos até o NEX atual.
 
 **Importante:** esta versão continua sendo local, sem login, sincronização em nuvem ou permissões de mestre/jogador. Os estados de combate/loucura com contadores e transferência de controle ainda precisam de uma etapa própria de implementação e testes antes de serem usados em mesa.
+
+
+## Etapa 1.2
+- Correções de ações de recursos, treino removível e painel de rolagem fechável.
+- Ataque e dano permanecem em resultados independentes e podem ser limpos separadamente.
+- Progressão exibe somente marcos já alcançados.
+- Poderes registrados aparecem antes do catálogo.
+- Botão de estado de luta com contador persistente de três quedas; encerrar a luta reinicia o contador.

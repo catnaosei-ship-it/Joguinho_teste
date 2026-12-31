@@ -83,3 +83,26 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 @media(max-width:760px){.skillrow{grid-template-columns:minmax(0,1fr) auto;gap:6px}.skillidentity{gap:7px}.skill-roll-inline{min-width:54px;padding:6px 7px}.skillactions .btn{min-height:36px;padding:6px 8px}.combat-mode{align-items:flex-start;flex-direction:column}.combat-mode button{width:100%}}
 
 .combat-pips{display:inline-flex;gap:6px;vertical-align:middle;margin-right:8px}.combat-pips i{display:block;width:12px;height:12px;border-radius:50%;border:1px solid #8ca494;background:#8ca494}.combat-pips i.spent{background:#a34c4c;border-color:#d16a70}.page.permadead .panel,.page.permadead .resource,.page.permadead .itemcard,.page.permadead .roll-panel{background:#481d23!important;border-color:#b94a50!important}.page.permadead .agentname,.page.permadead .resource b,.page.permadead h2,.page.permadead h3{color:#ffb5b8!important}
+
+/* Ordo: recursos com preenchimento proporcional e escala verde -> vermelho. */
+.resource { position:relative; overflow:hidden; background:linear-gradient(90deg,#426b50 var(--resource-pct,100%),#202629 var(--resource-pct,100%)) !important; border-color:#62786a; transition:background .2s ease,border-color .2s ease; }
+.resource[data-tone="full"] { background:linear-gradient(90deg,#356b45 100%,#202629 100%) !important; border-color:#70a47c; }
+.resource[data-tone="mid"] { background:linear-gradient(90deg,#6c9a70 var(--resource-pct,50%),#202629 var(--resource-pct,50%)) !important; border-color:#789b7d; }
+.resource[data-tone="low"] { background:linear-gradient(90deg,#9a7651 var(--resource-pct,30%),#202629 var(--resource-pct,30%)) !important; border-color:#a98a61; }
+.resource[data-tone="critical"] { background:linear-gradient(90deg,#a44c49 var(--resource-pct,20%),#202629 var(--resource-pct,20%)) !important; border-color:#b65b58; }
+.resource[data-tone="empty"] { background:#641f26 !important; border-color:#d05b62; }
+.skillrow { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.skillidentity { flex:1; min-width:0; }
+.skill-name { display:flex; flex-direction:column; gap:3px; }
+.skillactions { display:flex; align-items:center; gap:9px; flex:0 0 auto; }
+.skill-value { min-width:48px; min-height:38px; border:1px solid #46534b; border-radius:8px; background:#202629; color:#dce4de; font-weight:700; cursor:pointer; }
+.skill-value.is-trained { color:#b9d8c0; background:#263a2d; border-color:#6f9979; box-shadow:inset 0 0 0 1px #496b53; }
+.skillrow.skill-trained { background:linear-gradient(90deg,rgba(93,139,105,.19),rgba(16,20,23,.8)); border-left:3px solid #83b48f; padding-left:10px; }
+.skillrow.skill-trained .skill-name b { color:#b9d8c0; }
+@media(max-width:760px){.skillactions{gap:7px}.skill-value{min-width:43px;min-height:40px}.skill-roll-inline{min-width:64px}.resourcegrid{gap:8px}}
+.ritual-card { border-left:3px solid var(--line); }
+.ritual-card.element-blood { border-left-color:var(--element-blood); }
+.ritual-card.element-knowledge { border-left-color:var(--element-knowledge); }
+.ritual-card.element-energy { border-left-color:var(--element-energy); }
+.ritual-card.element-death { border-left-color:var(--element-death); }
+.ritual-card.element-fear { border-left-color:var(--element-fear); }
