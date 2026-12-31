@@ -1,6 +1,9 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordo v1.18 — Ficha de Agente</title>
-<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<html lang="pt-BR"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ordo v1.18 — Ficha de Agente</title>
+<link rel="stylesheet" href="styles.css?v=2"></head><body><div class="app">
 <header class="top"><div class="brand"><div class="sigil">O</div><div><b>ORDO</b><small>SISTEMA DE AGENTES • LIVRO-BASE v1.3 • v1.13</small></div></div><div class="topactions"><button class="btn" onclick="go('home')">Início</button><button class="btn" onclick="go('library')">Minhas fichas</button><button class="btn primary" onclick="go('create')">＋ Nova ficha</button></div></header>
 <main class="wrap">
 <section id="page-home" class="page active"><div class="hero"><div class="eyebrow">Terminal de operações</div><h1>Registro de agentes.</h1><p>Crie, organize e utilize suas fichas em um só lugar.</p><div class="kpis"><div class="kpi"><b id="homeCount">0</b><span>FICHAS SALVAS</span></div><div class="kpi"><b>1.3</b><span>LIVRO-BASE</span></div><div class="kpi"><b id="homeNex">—</b><span>NEX DA FICHA ABERTA</span></div><div class="kpi"><b>LOCAL</b><span>ARMAZENAMENTO</span></div></div></div><div class="grid2"><div class="panel"><h2>Comece por aqui</h2><div class="quickgrid"><button class="quick" onclick="go('create')"><b>＋ Criar agente</b><span>Inicie uma ficha passo a passo.</span></button><button class="quick" onclick="go('library')"><b>▤ Minhas fichas</b><span>Abra personagens salvos.</span></button><button class="quick" onclick="openCurrent()"><b>◈ Ficha atual</b><span>Continue de onde parou.</span></button></div></div><div class="panel"><h2>Agente em uso</h2><div id="homeCurrent" class="empty">Nenhuma ficha aberta.</div></div></div><p class="footer">Ordo é um projeto independente de apoio às mesas de Ordem Paranormal RPG. Não é um produto oficial. v1.16: Versatilidade na criação registra a habilidade real da trilha escolhida, com validação de catálogo.</p></section>
