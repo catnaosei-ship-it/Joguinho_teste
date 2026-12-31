@@ -126,3 +126,45 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .page .resource[data-resource][data-tone="empty"] b { color: #ffb5b8; }
 .skill-value { font-variant-numeric: tabular-nums; }
 .skill-value.is-trained::before { content: "★ "; }
+
+
+/* Etapa 1.5 — recursos empilhados e marcadores de recuperação */
+.resourcegrid.resource-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin-top:14px}
+.resourcegrid.resource-stack .resource{width:100%;min-height:66px;text-align:left;padding:10px 12px;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.resource-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.resource-top>div:first-child{display:flex;align-items:baseline;gap:9px;min-width:0;flex-wrap:wrap}
+.resource-top .resource-controls{margin:0;flex:0 0 auto}
+.resource-top .resource-controls button{min-width:34px;min-height:32px;font-size:17px}
+.resource-top b{font-size:20px!important;line-height:1.1}
+.resource-top small{font-size:10px!important;letter-spacing:.8px}
+.resource.recovery-mode .resource-top>div:first-child{display:none}
+.attempt-track{display:flex;align-items:center;gap:9px;min-height:25px;padding-top:2px}
+.attempt-track[hidden]{display:none!important}
+.attempt-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-right:3px}
+.attempt-dot{width:19px;height:19px;padding:0;border-radius:50%;border:2px solid #91a69a;background:#151a1d;box-shadow:inset 0 0 0 2px #151a1d;cursor:pointer;touch-action:manipulation}
+.attempt-dot.is-marked{background:#a9b8ad;border-color:#d2ded5;box-shadow:0 0 8px #a9b8ad66}
+.attempt-dot:focus-visible{outline:2px solid #d7e4da;outline-offset:3px}
+.page.madness-final .panel,.page.madness-final .resource,.page.madness-final .itemcard{background:#481d23!important;border-color:#b94a50!important}
+.page.madness-final .agentname,.page.madness-final .resource b,.page.madness-final h2,.page.madness-final h3{color:#ffb5b8!important}
+@media(max-width:620px){.resourcegrid.resource-stack{gap:8px}.resourcegrid.resource-stack .resource{min-height:62px;padding:9px 10px}.resource-top b{font-size:19px!important}.resource-top small{font-size:9px!important}.attempt-dot{width:21px;height:21px}}
+
+/* Ajustes visuais: cores distintas dos recursos e atributos interativos. */
+.attr-rollable { cursor:pointer; border-color:#53665b; background:linear-gradient(145deg,#202a26,#171c1f); transition:transform .15s ease,border-color .15s ease,background .15s ease; }
+.attr-rollable:hover,.attr-rollable:focus-visible { border-color:#9bb9a2; background:linear-gradient(145deg,#2b3c32,#1b2420); outline:none; transform:translateY(-1px); }
+.attr-roll-hint { display:block; margin-top:5px; color:#a9b8ad; font-size:10px; letter-spacing:.04em; }
+.attr-rollable b { color:#e8f0e8; text-shadow:0 0 12px #8bb99a44; }
+#catalogDetailModal { z-index:1000; }
+
+/* Recursos: cada barra parte de sua cor própria, progride ao vermelho e termina no estado especial. */
+.page .resource[data-resource="pv"],.page .resource[data-resource="pe"],.page .resource[data-resource="san"] { transition:background .22s ease,border-color .22s ease; }
+/* Janela persistente de rolagem de atributo */
+.attribute-roll-card { width:min(520px,100%); }
+.attribute-dice { display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0; }
+.attribute-die { min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border:1px solid #53665b;border-radius:10px;background:#202a26;color:#f0f0eb; }
+.attribute-die b { font-size:28px; }
+.attribute-die small { color:#a9b8ad;font-size:10px; }
+.attribute-die span { font-size:9px;color:#c5e2cb;text-align:center; }
+.attribute-die.die-lowest { border-color:#d2ad45;box-shadow:0 0 0 1px #d2ad4544;cursor:pointer; }
+.attribute-die:disabled { opacity:1;cursor:default; }
+.attribute-roll-result { margin:12px 0;padding:12px;border-radius:9px;background:#263a2d;border:1px solid #6f9979; }
+@media(max-width:420px){.attribute-dice{grid-template-columns:repeat(3,minmax(0,1fr));}}
