@@ -30,3 +30,50 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   --element-energy: #9862c7;
   --element-fear: #d8d2e6;
 }
+
+/* Identidade principal do Ordo: carvão, cinza e verde acinzentado. */
+:root { --red: #8ca494; --red2: #35483d; --green: #8ca494; --gold: #b7c5ba; }
+.btn.primary { background: #35483d !important; border-color: #64776b !important; }
+.btn.danger { background: #303638; border-color: #596267; }
+.sigil { border-color: #68776e; color: #cbd5ce; background: #202925; }
+.eyebrow { color: #a9b8ad; }
+.hero { background: radial-gradient(ellipse at 90% 0, #39463f 0, transparent 38%), linear-gradient(120deg,#202729,#101417); border-color: #46534b; }
+.tab.active, .step.active, .choice:has(input:checked), .loadout-nav button.active { background: #29372f; border-color: #65796b; color: #edf3ee; }
+.badge { background: #27342d; border-color: #53675a; color: #d4e0d6; }
+.creation-progress>i { background: linear-gradient(90deg,#536b5a,#a9b8ad); }
+.skillrow.skill-trained { background: linear-gradient(90deg,rgba(93,139,105,.22),transparent); border-left: 3px solid #83b48f; padding-left: 9px; border-radius: 5px; }
+.skillrow.skill-trained b { color: #a9d2b0; }
+.resource[data-tone="full"] { background: #203b2b; border-color: #5c9970; }
+.resource[data-tone="full"] b { color: #9fe0ad; }
+.resource[data-tone="mid"] { background: #26372e; border-color: #66846f; }
+.resource[data-tone="mid"] b { color: #c0d9c5; }
+.resource[data-tone="low"] { background: #39352b; border-color: #8c7950; }
+.resource[data-tone="low"] b { color: #e0c68c; }
+.resource[data-tone="critical"] { background: #422a2a; border-color: #a34c4c; }
+.resource[data-tone="critical"] b { color: #ff8b83; }
+.resource[data-tone="empty"] { background: #4b2024; border-color: #c64c55; }
+.resource[data-tone="empty"] b { color: #ff777e; }
+.ritual-element.element-knowledge { background:#4a3c19; border-color:#b89636; color:#f0d477; }
+.ritual-element.element-energy { background:#38264b; border-color:#9667bd; color:#d4b0f2; }
+.ritual-element.element-blood { background:#4b2024; border-color:#b94a50; color:#ff9da1; }
+.ritual-element.element-death { background:#303438; border-color:#9da5ad; color:#e1e5e9; }
+.ritual-element.element-fear { background:#34313e; border-color:#aaa2bd; color:#e5e0f0; }
+.agent-profile { display:flex; align-items:center; gap:14px; }
+.agent-photo { width:84px; height:84px; object-fit:cover; border-radius:12px; border:1px solid #65796b; }
+.photo-upload { display:inline-block; margin-top:7px; }
+.combat-results { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+.roll-result-card { min-width:0; background:#121719; border:1px solid var(--line); border-radius:9px; padding:10px; }
+.roll-result-card .rollbox { min-height:115px; }
+@media(max-width:760px) {
+ .skills-layout>.roll-panel { display:none; position:fixed; left:10px; right:10px; bottom:10px; top:auto; max-height:72vh; overflow:auto; z-index:50; box-shadow:0 12px 40px #000b; }
+ .skills-layout>.roll-panel.is-open { display:block; }
+ .skillactions { gap:9px; }
+ .skillactions .btn { min-height:36px; }
+ .combat-results { grid-template-columns:1fr 1fr; gap:7px; }
+ .roll-result-card { padding:7px; }
+ .roll-result-card .rollbox { padding:9px; font-size:11px; }
+ .roll-result-card .rolltotal { font-size:28px; }
+ .resource-controls { flex-wrap:wrap; }
+ .agent-photo { width:68px; height:68px; }
+}
+.rolltotal.natural-20 { color:#9fe0ad; text-shadow:0 0 16px #75c68b44; }
