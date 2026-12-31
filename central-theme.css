@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root {
+  --bg: #090b0d;
+  --surface: #101417;
+  --surface2: #13191c;
+  --surface3: #0c1012;
+  --line: #303a3d;
+  --text: #f0f0eb;
+  --muted: #929b9d;
+  --red: #9b4949;
+  --red2: #783b3d;
+  --gold: #a9b8ad;
+  --green: #8ca494;
+  --blue: #879aab;
+  --shadow: 0 12px 32px #0006;
+}
+body { font-family: 'DM Sans', sans-serif; background: radial-gradient(ellipse at 50% 34%, #182022 0%, #0c1012 38%, #090b0d 75%); }
+h1, h2, h3, .brand b, .brand small { font-family: 'Cinzel', serif; }
+.top { background: rgba(16,20,23,.96); }
+.hero { background: radial-gradient(ellipse at 90% 0, #493236 0, transparent 38%), linear-gradient(120deg,#202729,#101417); border-color: #46534b; }
+.eyebrow { color: #aeb9b1; }
+.btn.primary { background: #35483d; border-color: #66786b; }
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline-color: #a9b8ad; }
+
+/* Cores de identificação dos elementos — primeira definição visual */
+:root {
+  --element-blood: #b94a50;
+  --element-knowledge: #d2ad45;
+  --element-death: #b9bec3;
+  --element-energy: #9862c7;
+  --element-fear: #d8d2e6;
+}
